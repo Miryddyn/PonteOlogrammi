@@ -56,8 +56,7 @@ public class StatoRitorno : IStatoNPC
             movimento.Ferma();
             return;
         }
-        if(!movimento.PercorsoLibero(
-            destinazione, raggioOstacoli, ostacoli))
+        if(!movimento.PercorsoLibero( destinazione, raggioOstacoli, ostacoli))
         {
             Riprova();
             return;

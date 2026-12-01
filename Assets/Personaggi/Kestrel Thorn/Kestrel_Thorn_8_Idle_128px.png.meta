@@ -1,0 +1,951 @@
+fileFormatVersion: 2
+guid: 02eb64153602cbe448a3b3891eb08a95
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8489388828022636968
+    second: Kestrel_Thorn_8_Idle_128px_0
+  - first:
+      213: 6037159509747698833
+    second: Kestrel_Thorn_8_Idle_128px_1
+  - first:
+      213: 8328485537001619555
+    second: Kestrel_Thorn_8_Idle_128px_2
+  - first:
+      213: -446705593366882685
+    second: Kestrel_Thorn_8_Idle_128px_3
+  - first:
+      213: 2328743347906454651
+    second: Kestrel_Thorn_8_Idle_128px_4
+  - first:
+      213: 426572441059687799
+    second: Kestrel_Thorn_8_Idle_128px_5
+  - first:
+      213: -3125625963230706135
+    second: Kestrel_Thorn_8_Idle_128px_6
+  - first:
+      213: -5165169643156676980
+    second: Kestrel_Thorn_8_Idle_128px_7
+  - first:
+      213: -6522136929598239886
+    second: Kestrel_Thorn_8_Idle_128px_8
+  - first:
+      213: -4708353779211704566
+    second: Kestrel_Thorn_8_Idle_128px_9
+  - first:
+      213: 7056664765626692655
+    second: Kestrel_Thorn_8_Idle_128px_10
+  - first:
+      213: -1992254823418030620
+    second: Kestrel_Thorn_8_Idle_128px_11
+  - first:
+      213: 6860176949260490276
+    second: Kestrel_Thorn_8_Idle_128px_12
+  - first:
+      213: 2725757525105310691
+    second: Kestrel_Thorn_8_Idle_128px_13
+  - first:
+      213: 741508015951175920
+    second: Kestrel_Thorn_8_Idle_128px_14
+  - first:
+      213: -3324838128132085094
+    second: Kestrel_Thorn_8_Idle_128px_15
+  - first:
+      213: -3924787273296320932
+    second: Kestrel_Thorn_8_Idle_128px_16
+  - first:
+      213: 5127887921602365493
+    second: Kestrel_Thorn_8_Idle_128px_17
+  - first:
+      213: -8842332726040381873
+    second: Kestrel_Thorn_8_Idle_128px_18
+  - first:
+      213: -3410423294800807466
+    second: Kestrel_Thorn_8_Idle_128px_19
+  - first:
+      213: -6692741691393378241
+    second: Kestrel_Thorn_8_Idle_128px_20
+  - first:
+      213: 3649804970514231284
+    second: Kestrel_Thorn_8_Idle_128px_21
+  - first:
+      213: -3015772470252519239
+    second: Kestrel_Thorn_8_Idle_128px_22
+  - first:
+      213: -3603379392350112230
+    second: Kestrel_Thorn_8_Idle_128px_23
+  - first:
+      213: -7959474026788758285
+    second: Kestrel_Thorn_8_Idle_128px_24
+  - first:
+      213: 6406972781465401343
+    second: Kestrel_Thorn_8_Idle_128px_25
+  - first:
+      213: -478495971992296858
+    second: Kestrel_Thorn_8_Idle_128px_26
+  - first:
+      213: 5615101495914127097
+    second: Kestrel_Thorn_8_Idle_128px_27
+  - first:
+      213: -3984292188369569959
+    second: Kestrel_Thorn_8_Idle_128px_28
+  - first:
+      213: -4386967904665759652
+    second: Kestrel_Thorn_8_Idle_128px_29
+  - first:
+      213: -6929572556569401380
+    second: Kestrel_Thorn_8_Idle_128px_30
+  - first:
+      213: 3750830948600315036
+    second: Kestrel_Thorn_8_Idle_128px_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1857e092e50d570800000000000000
+      internalID: 8489388828022636968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c02ee769c48c350800000000000000
+      internalID: 6037159509747698833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360c5fd3879b49370800000000000000
+      internalID: 8328485537001619555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386df2c21abfcc9f0800000000000000
+      internalID: -446705593366882685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74a4099cbb515020800000000000000
+      internalID: 2328743347906454651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_5
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d7554006d7be500800000000000000
+      internalID: 426572441059687799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_6
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92645e82fbb8f94d0800000000000000
+      internalID: -3125625963230706135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_7
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ed3076391a158b0800000000000000
+      internalID: -5165169643156676980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b07dea407bc75a0800000000000000
+      internalID: -6522136929598239886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_9
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07e7390f2198aeb0800000000000000
+      internalID: -4708353779211704566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_10
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24b13e673f4ee160800000000000000
+      internalID: 7056664765626692655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_11
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e51c142bc61a54e0800000000000000
+      internalID: -1992254823418030620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4269efca69e343f50800000000000000
+      internalID: 6860176949260490276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebffb30706d3d520800000000000000
+      internalID: 2725757525105310691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0efd0ac9d5a4a00800000000000000
+      internalID: 741508015951175920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_15
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a2305965dcbd1d0800000000000000
+      internalID: -3324838128132085094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56e234f4ca5889c0800000000000000
+      internalID: -3924787273296320932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_17
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538002f55eae92740800000000000000
+      internalID: 5127887921602365493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_18
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f463d8efb39b94580800000000000000
+      internalID: -8842332726040381873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_19
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d93ea3251ebba0d0800000000000000
+      internalID: -3410423294800807466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38fc0f24ea9e13a0800000000000000
+      internalID: -6692741691393378241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_21
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffa4fe7846b6a230800000000000000
+      internalID: 3649804970514231284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_22
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b04233aae2d526d0800000000000000
+      internalID: -3015772470252519239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_23
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a163200c8893efdc0800000000000000
+      internalID: -3603379392350112230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fcde423b844a8190800000000000000
+      internalID: -7959474026788758285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_25
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff777d49cc32ae850800000000000000
+      internalID: 6406972781465401343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_26
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662a1fad27a0c59f0800000000000000
+      internalID: -478495971992296858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_27
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fed9b97f09dced40800000000000000
+      internalID: 5615101495914127097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9573ed64d53f4b8c0800000000000000
+      internalID: -3984292188369569959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_29
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c509b511feb5e13c0800000000000000
+      internalID: -4386967904665759652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_30
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7a268697635df90800000000000000
+      internalID: -6929572556569401380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kestrel_Thorn_8_Idle_128px_31
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9cfcdfffd0ad0430800000000000000
+      internalID: 3750830948600315036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3f0fd851ddfd68743b1875868453e177
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":8.0},"gridSpriteSize":{"x":128.0,"y":128.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Kestrel_Thorn_8_Idle_128px_0: 8489388828022636968
+      Kestrel_Thorn_8_Idle_128px_1: 6037159509747698833
+      Kestrel_Thorn_8_Idle_128px_10: 7056664765626692655
+      Kestrel_Thorn_8_Idle_128px_11: -1992254823418030620
+      Kestrel_Thorn_8_Idle_128px_12: 6860176949260490276
+      Kestrel_Thorn_8_Idle_128px_13: 2725757525105310691
+      Kestrel_Thorn_8_Idle_128px_14: 741508015951175920
+      Kestrel_Thorn_8_Idle_128px_15: -3324838128132085094
+      Kestrel_Thorn_8_Idle_128px_16: -3924787273296320932
+      Kestrel_Thorn_8_Idle_128px_17: 5127887921602365493
+      Kestrel_Thorn_8_Idle_128px_18: -8842332726040381873
+      Kestrel_Thorn_8_Idle_128px_19: -3410423294800807466
+      Kestrel_Thorn_8_Idle_128px_2: 8328485537001619555
+      Kestrel_Thorn_8_Idle_128px_20: -6692741691393378241
+      Kestrel_Thorn_8_Idle_128px_21: 3649804970514231284
+      Kestrel_Thorn_8_Idle_128px_22: -3015772470252519239
+      Kestrel_Thorn_8_Idle_128px_23: -3603379392350112230
+      Kestrel_Thorn_8_Idle_128px_24: -7959474026788758285
+      Kestrel_Thorn_8_Idle_128px_25: 6406972781465401343
+      Kestrel_Thorn_8_Idle_128px_26: -478495971992296858
+      Kestrel_Thorn_8_Idle_128px_27: 5615101495914127097
+      Kestrel_Thorn_8_Idle_128px_28: -3984292188369569959
+      Kestrel_Thorn_8_Idle_128px_29: -4386967904665759652
+      Kestrel_Thorn_8_Idle_128px_3: -446705593366882685
+      Kestrel_Thorn_8_Idle_128px_30: -6929572556569401380
+      Kestrel_Thorn_8_Idle_128px_31: 3750830948600315036
+      Kestrel_Thorn_8_Idle_128px_4: 2328743347906454651
+      Kestrel_Thorn_8_Idle_128px_5: 426572441059687799
+      Kestrel_Thorn_8_Idle_128px_6: -3125625963230706135
+      Kestrel_Thorn_8_Idle_128px_7: -5165169643156676980
+      Kestrel_Thorn_8_Idle_128px_8: -6522136929598239886
+      Kestrel_Thorn_8_Idle_128px_9: -4708353779211704566
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
