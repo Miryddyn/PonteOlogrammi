@@ -1,0 +1,1731 @@
+fileFormatVersion: 2
+guid: e8728e802ce04ae488af123057c13ac3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9195296576688871899
+    second: Pulsanti_SCI-FI_controls_0
+  - first:
+      213: 8322370868034491546
+    second: Pulsanti_SCI-FI_controls_1
+  - first:
+      213: 8297029586663504044
+    second: Pulsanti_SCI-FI_controls_2
+  - first:
+      213: -3333505773368753085
+    second: Pulsanti_SCI-FI_controls_3
+  - first:
+      213: 6477225570927459700
+    second: Pulsanti_SCI-FI_controls_4
+  - first:
+      213: 1506954372589878186
+    second: Pulsanti_SCI-FI_controls_5
+  - first:
+      213: -7818101886333869625
+    second: Pulsanti_SCI-FI_controls_6
+  - first:
+      213: 6271704017052985865
+    second: Pulsanti_SCI-FI_controls_7
+  - first:
+      213: 1937644227726543983
+    second: Pulsanti_SCI-FI_controls_8
+  - first:
+      213: -3573222113432413728
+    second: Pulsanti_SCI-FI_controls_9
+  - first:
+      213: -4701966989625021438
+    second: Pulsanti_SCI-FI_controls_10
+  - first:
+      213: 6553625605301789423
+    second: Pulsanti_SCI-FI_controls_11
+  - first:
+      213: -6012324746501147038
+    second: Pulsanti_SCI-FI_controls_12
+  - first:
+      213: 120781540477502177
+    second: Pulsanti_SCI-FI_controls_13
+  - first:
+      213: -554757847593313510
+    second: Pulsanti_SCI-FI_controls_14
+  - first:
+      213: -617906239004777892
+    second: Pulsanti_SCI-FI_controls_15
+  - first:
+      213: 4573284358049414829
+    second: Pulsanti_SCI-FI_controls_16
+  - first:
+      213: 3567361139597052836
+    second: Pulsanti_SCI-FI_controls_17
+  - first:
+      213: 8902201843308761623
+    second: Pulsanti_SCI-FI_controls_18
+  - first:
+      213: -707409118189702164
+    second: Pulsanti_SCI-FI_controls_19
+  - first:
+      213: -6691163716939675392
+    second: Pulsanti_SCI-FI_controls_20
+  - first:
+      213: -9156162605669937075
+    second: Pulsanti_SCI-FI_controls_21
+  - first:
+      213: -5997516326568266097
+    second: Pulsanti_SCI-FI_controls_22
+  - first:
+      213: -6874849299434801210
+    second: Pulsanti_SCI-FI_controls_23
+  - first:
+      213: -3755000558759762906
+    second: Pulsanti_SCI-FI_controls_24
+  - first:
+      213: -3373249382566086481
+    second: Pulsanti_SCI-FI_controls_25
+  - first:
+      213: 4766859452002890471
+    second: Pulsanti_SCI-FI_controls_26
+  - first:
+      213: 9139534520621914546
+    second: Pulsanti_SCI-FI_controls_27
+  - first:
+      213: -6135364756626693384
+    second: Pulsanti_SCI-FI_controls_28
+  - first:
+      213: 425279907606518292
+    second: Pulsanti_SCI-FI_controls_29
+  - first:
+      213: -620402305702203435
+    second: Pulsanti_SCI-FI_controls_30
+  - first:
+      213: 6447219652859516414
+    second: Pulsanti_SCI-FI_controls_31
+  - first:
+      213: -6409334936156290666
+    second: Pulsanti_SCI-FI_controls_32
+  - first:
+      213: -3166612179119732574
+    second: Pulsanti_SCI-FI_controls_33
+  - first:
+      213: -2829032390768257579
+    second: Pulsanti_SCI-FI_controls_34
+  - first:
+      213: -8512829286269959398
+    second: Pulsanti_SCI-FI_controls_35
+  - first:
+      213: 8262565537143202256
+    second: Pulsanti_SCI-FI_controls_36
+  - first:
+      213: -4719053939736585259
+    second: Pulsanti_SCI-FI_controls_37
+  - first:
+      213: 1551338453441496814
+    second: Pulsanti_SCI-FI_controls_38
+  - first:
+      213: -1952030011780690619
+    second: Pulsanti_SCI-FI_controls_39
+  - first:
+      213: -5574291143135217169
+    second: Pulsanti_SCI-FI_controls_40
+  - first:
+      213: 3951422211167387459
+    second: Pulsanti_SCI-FI_controls_41
+  - first:
+      213: 7894626730591253012
+    second: Pulsanti_SCI-FI_controls_42
+  - first:
+      213: -2430656650946531354
+    second: Pulsanti_SCI-FI_controls_43
+  - first:
+      213: -7742062495215760860
+    second: Pulsanti_SCI-FI_controls_44
+  - first:
+      213: 8032974205797174833
+    second: Pulsanti_SCI-FI_controls_45
+  - first:
+      213: 5922082822538065226
+    second: Pulsanti_SCI-FI_controls_46
+  - first:
+      213: 5403506198198434779
+    second: Pulsanti_SCI-FI_controls_47
+  - first:
+      213: -7406006490910303768
+    second: Pulsanti_SCI-FI_controls_48
+  - first:
+      213: 1429274307102809883
+    second: Pulsanti_SCI-FI_controls_49
+  - first:
+      213: 4066214629391304762
+    second: Pulsanti_SCI-FI_controls_50
+  - first:
+      213: 2169225881177357135
+    second: Pulsanti_SCI-FI_controls_51
+  - first:
+      213: -6221281954562103599
+    second: Pulsanti_SCI-FI_controls_52
+  - first:
+      213: -7825796785904535581
+    second: Pulsanti_SCI-FI_controls_53
+  - first:
+      213: 711830351418133494
+    second: Pulsanti_SCI-FI_controls_54
+  - first:
+      213: -7138237502017081494
+    second: Pulsanti_SCI-FI_controls_55
+  - first:
+      213: -1428843624973066905
+    second: Pulsanti_SCI-FI_controls_56
+  - first:
+      213: -1281573700936681803
+    second: Pulsanti_SCI-FI_controls_57
+  - first:
+      213: -2934775845852156699
+    second: Pulsanti_SCI-FI_controls_58
+  - first:
+      213: -494430874128848207
+    second: Pulsanti_SCI-FI_controls_59
+  - first:
+      213: 6012275828627805600
+    second: Pulsanti_SCI-FI_controls_60
+  - first:
+      213: 2697548344345346333
+    second: Pulsanti_SCI-FI_controls_61
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 405
+        width: 106
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52628167b7eb36080800000000000000
+      internalID: -9195296576688871899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 407
+        width: 102
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94514ee5300f7370800000000000000
+      internalID: 8322370868034491546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_2
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 498
+        width: 9
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8fbf31378f42370800000000000000
+      internalID: 8297029586663504044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_3
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 498
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34444a929220db1d0800000000000000
+      internalID: -3333505773368753085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_4
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 498
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d3535c65ab3e950800000000000000
+      internalID: 6477225570927459700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_5
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 498
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aabf0f68407c9e410800000000000000
+      internalID: 1506954372589878186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_6
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 472
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c12247a1c5808390800000000000000
+      internalID: -7818101886333869625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_7
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 472
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a65d81391990750800000000000000
+      internalID: 6271704017052985865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_8
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 448
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c0ab6b825e3ea10800000000000000
+      internalID: 1937644227726543983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_9
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 452
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e95a496b6d596ec0800000000000000
+      internalID: -3573222113432413728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_10
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 451
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ca9cd5fe14fbeb0800000000000000
+      internalID: -4701966989625021438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_11
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 451
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2eae2f3c723fa50800000000000000
+      internalID: 6553625605301789423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_12
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 436
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266328a6f7eef8ca0800000000000000
+      internalID: -6012324746501147038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 341
+        width: 106
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2069fcb2a1da100800000000000000
+      internalID: 120781540477502177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_14
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 343
+        width: 102
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b17d54daa1d48f0800000000000000
+      internalID: -554757847593313510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 277
+        width: 106
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c526f97ac81cc67f0800000000000000
+      internalID: -617906239004777892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_16
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 279
+        width: 102
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daeb262b4e1977f30800000000000000
+      internalID: 4573284358049414829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 229
+        width: 106
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab07374e00d18130800000000000000
+      internalID: 3567361139597052836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_18
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 231
+        width: 102
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7121f3d1969fa8b70800000000000000
+      internalID: 8902201843308761623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_19
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 189
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce33e6fa727ce26f0800000000000000
+      internalID: -707409118189702164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_20
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 189
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00904ddfc063423a0800000000000000
+      internalID: -6691163716939675392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_21
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 189
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40145f1f96cee080800000000000000
+      internalID: -9156162605669937075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_22
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 189
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86fa4c5daa84cca0800000000000000
+      internalID: -5997516326568266097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_23
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 189
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c778d69cf0a790a0800000000000000
+      internalID: -6874849299434801210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 152
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6242bbbf2ee83ebc0800000000000000
+      internalID: -3755000558759762906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_25
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 149
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8b75d0f8fcf21d0800000000000000
+      internalID: -3373249382566086481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_26
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 149
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e278da6a69472240800000000000000
+      internalID: 4766859452002890471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_27
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 149
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9d612293626de70800000000000000
+      internalID: 9139534520621914546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_28
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 149
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f2a0d9a24ecadaa0800000000000000
+      internalID: -6135364756626693384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_29
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 128
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a5ffe92d5e6e500800000000000000
+      internalID: 425279907606518292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_30
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 128
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df69c6d363e367f0800000000000000
+      internalID: -620402305702203435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_31
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 128
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5db9d8d10297950800000000000000
+      internalID: 6447219652859516414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_32
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 128
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69147eb65d77d07a0800000000000000
+      internalID: -6409334936156290666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_33
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 128
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a88422200fed04d0800000000000000
+      internalID: -3166612179119732574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_34
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 128
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d51f2a87024db8d0800000000000000
+      internalID: -2829032390768257579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_35
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 128
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a134656fdda5cd980800000000000000
+      internalID: -8512829286269959398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_36
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 113
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d12ece34978aa270800000000000000
+      internalID: 8262565537143202256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_37
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 130
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbd716c17d828eb0800000000000000
+      internalID: -4719053939736585259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_38
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 130
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6c8c3aa16778510800000000000000
+      internalID: 1551338453441496814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_39
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 130
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d09eceb0ff8e4e0800000000000000
+      internalID: -1952030011780690619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_40
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 130
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9b1da3db324a2b0800000000000000
+      internalID: -5574291143135217169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_41
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 115
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f7836c09546d630800000000000000
+      internalID: 3951422211167387459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_42
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 115
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412f1371f295f8d60800000000000000
+      internalID: 7894626730591253012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_43
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 115
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef246577a2944ed0800000000000000
+      internalID: -2430656650946531354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_44
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 115
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a4ac70e2bae8490800000000000000
+      internalID: -7742062495215760860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_45
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 116
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e8a6aca7bda7f60800000000000000
+      internalID: 8032974205797174833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_46
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 116
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45f2d753f67f2250800000000000000
+      internalID: 5922082822538065226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_47
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 114
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb3d3d124c1dfa40800000000000000
+      internalID: 5403506198198434779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_48
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 114
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9dd01d554983990800000000000000
+      internalID: -7406006490910303768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_49
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 114
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f9471e86dc5d310800000000000000
+      internalID: 1429274307102809883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_50
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 114
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a388d5569a81e6830800000000000000
+      internalID: 4066214629391304762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 128
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bf8252273aa1e10800000000000000
+      internalID: 2169225881177357135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_52
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 64
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d627ca260199a9a0800000000000000
+      internalID: -6221281954562103599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_53
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 64
+        width: 12
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e734cb394f256390800000000000000
+      internalID: -7825796785904535581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_54
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 42
+        width: 96
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb8e94eeede0e900800000000000000
+      internalID: 711830351418133494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_55
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 64
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f66e9dfc2efec90800000000000000
+      internalID: -7138237502017081494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_56
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 32
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d16ed1b4abb2ce0800000000000000
+      internalID: -1428843624973066905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_57
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 25
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6bf22528fe63ee0800000000000000
+      internalID: -1281573700936681803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_58
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 14
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ece594dae49547d0800000000000000
+      internalID: -2934775845852156699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_59
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 14
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba60955dbd6329f0800000000000000
+      internalID: -494430874128848207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 139
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a517010305ef6350800000000000000
+      internalID: 6012275828627805600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulsanti_SCI-FI_controls_61
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 9
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11c52d4ded9f6520800000000000000
+      internalID: 2697548344345346333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a78673cd125566043b3aac19a625da29
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pulsanti_SCI-FI_controls_0: -9195296576688871899
+      Pulsanti_SCI-FI_controls_1: 8322370868034491546
+      Pulsanti_SCI-FI_controls_10: -4701966989625021438
+      Pulsanti_SCI-FI_controls_11: 6553625605301789423
+      Pulsanti_SCI-FI_controls_12: -6012324746501147038
+      Pulsanti_SCI-FI_controls_13: 120781540477502177
+      Pulsanti_SCI-FI_controls_14: -554757847593313510
+      Pulsanti_SCI-FI_controls_15: -617906239004777892
+      Pulsanti_SCI-FI_controls_16: 4573284358049414829
+      Pulsanti_SCI-FI_controls_17: 3567361139597052836
+      Pulsanti_SCI-FI_controls_18: 8902201843308761623
+      Pulsanti_SCI-FI_controls_19: -707409118189702164
+      Pulsanti_SCI-FI_controls_2: 8297029586663504044
+      Pulsanti_SCI-FI_controls_20: -6691163716939675392
+      Pulsanti_SCI-FI_controls_21: -9156162605669937075
+      Pulsanti_SCI-FI_controls_22: -5997516326568266097
+      Pulsanti_SCI-FI_controls_23: -6874849299434801210
+      Pulsanti_SCI-FI_controls_24: -3755000558759762906
+      Pulsanti_SCI-FI_controls_25: -3373249382566086481
+      Pulsanti_SCI-FI_controls_26: 4766859452002890471
+      Pulsanti_SCI-FI_controls_27: 9139534520621914546
+      Pulsanti_SCI-FI_controls_28: -6135364756626693384
+      Pulsanti_SCI-FI_controls_29: 425279907606518292
+      Pulsanti_SCI-FI_controls_3: -3333505773368753085
+      Pulsanti_SCI-FI_controls_30: -620402305702203435
+      Pulsanti_SCI-FI_controls_31: 6447219652859516414
+      Pulsanti_SCI-FI_controls_32: -6409334936156290666
+      Pulsanti_SCI-FI_controls_33: -3166612179119732574
+      Pulsanti_SCI-FI_controls_34: -2829032390768257579
+      Pulsanti_SCI-FI_controls_35: -8512829286269959398
+      Pulsanti_SCI-FI_controls_36: 8262565537143202256
+      Pulsanti_SCI-FI_controls_37: -4719053939736585259
+      Pulsanti_SCI-FI_controls_38: 1551338453441496814
+      Pulsanti_SCI-FI_controls_39: -1952030011780690619
+      Pulsanti_SCI-FI_controls_4: 6477225570927459700
+      Pulsanti_SCI-FI_controls_40: -5574291143135217169
+      Pulsanti_SCI-FI_controls_41: 3951422211167387459
+      Pulsanti_SCI-FI_controls_42: 7894626730591253012
+      Pulsanti_SCI-FI_controls_43: -2430656650946531354
+      Pulsanti_SCI-FI_controls_44: -7742062495215760860
+      Pulsanti_SCI-FI_controls_45: 8032974205797174833
+      Pulsanti_SCI-FI_controls_46: 5922082822538065226
+      Pulsanti_SCI-FI_controls_47: 5403506198198434779
+      Pulsanti_SCI-FI_controls_48: -7406006490910303768
+      Pulsanti_SCI-FI_controls_49: 1429274307102809883
+      Pulsanti_SCI-FI_controls_5: 1506954372589878186
+      Pulsanti_SCI-FI_controls_50: 4066214629391304762
+      Pulsanti_SCI-FI_controls_51: 2169225881177357135
+      Pulsanti_SCI-FI_controls_52: -6221281954562103599
+      Pulsanti_SCI-FI_controls_53: -7825796785904535581
+      Pulsanti_SCI-FI_controls_54: 711830351418133494
+      Pulsanti_SCI-FI_controls_55: -7138237502017081494
+      Pulsanti_SCI-FI_controls_56: -1428843624973066905
+      Pulsanti_SCI-FI_controls_57: -1281573700936681803
+      Pulsanti_SCI-FI_controls_58: -2934775845852156699
+      Pulsanti_SCI-FI_controls_59: -494430874128848207
+      Pulsanti_SCI-FI_controls_6: -7818101886333869625
+      Pulsanti_SCI-FI_controls_60: 6012275828627805600
+      Pulsanti_SCI-FI_controls_61: 2697548344345346333
+      Pulsanti_SCI-FI_controls_7: 6271704017052985865
+      Pulsanti_SCI-FI_controls_8: 1937644227726543983
+      Pulsanti_SCI-FI_controls_9: -3573222113432413728
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
