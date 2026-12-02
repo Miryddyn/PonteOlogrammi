@@ -3,12 +3,12 @@ using UnityEngine;
 public class MissioneEsplorazione : Missione
 {
     [Header("Esplorazione")]
-    [SerializeField] private string nomeLuogo = "rovine";
+    [SerializeField] private string nomeLuogo = "StanzaCeleste";
     [SerializeField] private AreaObiettivoMissione areaDestinazione;
     private bool luogoRaggiunto;
 
     public override string TestoObiettivo => luogoRaggiunto 
-        ? $"{nomeLuogo}: obiettivo raggiunto, torna indietro" 
+        ? $"{nomeLuogo}: obiettivo raggiunto, torna da Huges" 
         : $"Raggiungi {nomeLuogo}";
 
     protected override bool VerificaPreparazione()

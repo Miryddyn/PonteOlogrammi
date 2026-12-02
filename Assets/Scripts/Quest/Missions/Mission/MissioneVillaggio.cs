@@ -4,6 +4,6 @@ using UnityEngine;
 
 public class MissioneVillaggio : MissioneEliminazione
 {
-    protected override string NomeNemici => "Goblin";
+    protected override string NomeNemici => "Soldato1";
     
 }

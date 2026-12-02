@@ -85,4 +85,19 @@ public abstract class Missione : MonoBehaviour
         NotificaModifica();
         return true;
     }
+
+    public virtual DatiMissione CreaDati()
+    {
+        return new DatiMissione
+        {
+            id = Id,
+            stato = (int)Stato
+        };
+    }
+
+    public virtual void Ripristina(DatiMissione dati)
+    {
+        Stato = (StatoMissione)dati.stato;
+        NotificaModifica();
+    }    
 }
