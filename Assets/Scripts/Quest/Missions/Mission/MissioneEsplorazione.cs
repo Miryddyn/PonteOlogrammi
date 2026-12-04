@@ -8,7 +8,7 @@ public class MissioneEsplorazione : Missione
     private bool luogoRaggiunto;
 
     public override string TestoObiettivo => luogoRaggiunto 
-        ? $"{nomeLuogo}: obiettivo raggiunto, torna da Huges" 
+        ? $"{nomeLuogo}: obiettivo raggiunto, torna da Hughes" 
         : $"Raggiungi {nomeLuogo}";
 
     protected override bool VerificaPreparazione()
